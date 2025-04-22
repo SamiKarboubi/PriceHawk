@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+.env
+
+# Virtualenv
+env/
+
+# React
+node_modules/
+build/
+dist/
+.env.local

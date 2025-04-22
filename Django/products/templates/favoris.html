@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h2>Vos produits favoris</h2><a href="/">Retour</a>
+    <a href="{% url 'verify' %}">Verifier le changement de prix de vos produits favoris !</a>
+    {% if favoris %}
+    <ul>
+        {% for favori in favoris %}
+        <li>
+            {{ favori.product.name }} - {{ favori.product.price }} €
+            <a href="{{ favori.product.url }}" target="_blank">Voir le produit</a>
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>Aucun produit dans vos favoris.</p>
+    {% endif %}
+    
+
+</body>
+</html>
