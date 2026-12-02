@@ -1,12 +1,24 @@
-*.pyc
+# Python
 __pycache__/
-.env
-
-# Virtualenv
+*.pyc
 env/
+.venv/
+venv/
 
-# React
+# Django
+backend/db.sqlite3
+backend/staticfiles/
+.env
+!.env.example
+
+# Node / Vite
 node_modules/
-build/
 dist/
+build/
 .env.local
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

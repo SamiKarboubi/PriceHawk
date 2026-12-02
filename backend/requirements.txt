@@ -1,0 +1,17 @@
+Django==5.1.7
+djangorestframework==3.16.0
+djangorestframework-simplejwt==5.5.0
+django-cors-headers==4.7.0
+whitenoise==6.8.2
+python-dotenv==1.0.1
+psycopg[binary]==3.2.3
+gunicorn==23.0.0
+
+# Scraping
+requests==2.32.3
+beautifulsoup4==4.13.3
+selenium==4.30.0
+
+# AI assistant (local LLM through Ollama)
+langchain-core==0.3.51
+langchain-ollama==0.3.1
